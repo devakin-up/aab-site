@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aab</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="shortcut icon" href="./assets/images/aab-favicon.png" type="image/x-icon">
+    <style>
+        .aligner-two-two{
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 70px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p>Chargement...</p>
+        </div>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <img src="./assets/images/aab-logo-web.jpg" alt="" class="">
+                <ul class="nav-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#activites">Activités</a></li>
+                    <li><a href="#produits">Produits</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section avec Slider -->
+    <section class="hero-slider" id="accueil">
+        <div class="slides-container">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('./assets/images/ai-generated-8708404.jpg')">
+                <div class="slide-content">
+                    <h1>L'Excellence Agricole Intégrée</h1>
+                    <p>Production animale, Production végétale et transformation agro-alimentaire <br> de qualité supérieure</p>
+                    <a href="#contact" class="btn">Nous contacter</a>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('./assets/images/61WlfU5zVnL.jpg')">
+                <div class="slide-content">
+                    <h1>Culture Durable d'Anacarde</h1>
+                    <p>Des noix de cajou de première qualité <br> cultivées avec passion en Afrique</p>
+                    <a href="#produits" class="btn">Découvrir nos produits</a>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('./assets/images/image-accueil-3.jpg')">
+                <div class="slide-content">
+                    <h1>Transformation Locale</h1>
+                    <p>Valorisation complète de la production <br> du fruit à la noix de cajou</p>
+                    <a href="#activites" class="btn">Nos activités</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Boutons de navigation -->
+        <button class="slider-btn prev-btn">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next-btn">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <!-- Points indicateurs -->
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <!-- <h2>À Propos de Nous</h2> -->
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./assets/images/cashew_intro_1.png" alt="Notre exploitation agricole">
+                </div>
+                <div class="about-text">
+                    <h3>Notre Histoire et Notre Mission</h3>
+                    <p>Dépuis sa création en 2019, Alafia Agro Business est une exploitation agricole intégrée qui associe savoir-faire traditionnel et technologies innovantes. Elle s'engage à produire des aliments sains, de qualité supérieurs et tout en préservant l'environnement et en valorisant les ressources locales.</p>
+                    <p>Nous combinons trois activités complémentaires : la production animale, la production végétale et la transformation agro-alimentaire, créant ainsi une chaîne de valeur complète du champ à l'assiette.</p>
+                    
+                    <div class="mission-vision">
+                        <div class="mission-item">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h4>Notre Mission</h4>
+                                <p>Produire des aliments sains et de haute qualité tout en préservant l'environnement et en soutenant l'économie locale.</p>
+                            </div>
+                        </div>
+                        <div class="mission-item">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h4>Notre Vision</h4>
+                                <p>D'ici 2030, nous visons à incarner un model régional d'agriculture durable, innovante et respectueuse de l'environnement.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- <a href="#activites" class="btn btn-accent">Découvrir nos activités</a> -->
+                </div>
+            </div>
+            <div class="values">
+                <div class="value-item">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Durabilité</h3>
+                    <p>Pratiques agricoles respectueuses de l'environnement</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-award"></i>
+                    <h3>Qualité</h3>
+                    <p>Produits certifiés répondant aux normes les plus strictes</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Partage</h3>
+                    <p>Collaboration étroite avec les communautés locales</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-heart"></i>
+                    <h3>Passion</h3>
+                    <p>Amour du métier et respect du vivant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="activities" id="activites">
+        <div class="container">
+            <h2>Nos Activités</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-img">
+                        <img src="./assets/images/production-animale-image.jpg" alt="Production animale">
+                    </div>
+                    <div class="activity-content">
+                        <h3>Production Animale</h3>
+                        <p>Élevage de bétail et de volailles dans des conditions optimales, respectant le bien-être animal et les normes sanitaires.</p>
+                        <ul>
+                            <li>Ovins</li>
+                            <li>Caprins</li>
+                            <li>Volailles</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-img">
+                        <img src="./assets/images/production-vegetale-image.jpg" alt="Production végétale">
+                    </div>
+                    <div class="activity-content">
+                        <h3>Production Végétale</h3>
+                        <p>Culture de produits maraîchers, céréalières et fruitières selon des méthodes durables et respectueuses de l'environnement.</p>
+                        <ul>
+                            <li>Légumes</li>
+                            <li>Céréales</li>
+                            <li>Vergers diversifiés</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-img">
+                        <img src="./assets/images/transformation-agro-alimentaire.jpg" alt="Transformation agro-alimentaire">
+                    </div>
+                    <div class="activity-content">
+                        <h3>Transformation Agro-alimentaire</h3>
+                        <p>Transformation de nos productions en produits finis de qualité, destinés à la vente locale et régionale.</p>
+                        <ul>
+                            <li>Amandes de cajou</li>
+                            <li>Beurre de cajou</li>
+                            <li>Miel de cajou</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="produits">
+        <div class="container">
+            <h2>Nos Produits</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./assets/images/homme-africain-recolte-legumes_23-2151441263.jpg" alt="Légumes frais">
+                    </div>
+                    <div class="product-content">
+                        <h3>Légumes Frais</h3>
+                        <p>Légumes de saison cultivés sans pesticides.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./assets/images/image-accueil-2.jpg" alt="Produits laitiers">
+                    </div>
+                    <div class="product-content">
+                        <h3>Produits Laitiers</h3>
+                        <p>Fromages, yaourts et lait frais de notre ferme.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./assets/images/poulet_yassa_chicken_rice_with_onion_sauce_0.jpg" alt="Viandes">
+                    </div>
+                    <div class="product-content">
+                        <h3>Viandes</h3>
+                        <p>Viandes bovines et volailles élevées en plein air.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./assets/images/produits-transformés.jpg" alt="Produits transformés">
+                    </div>
+                    <div class="product-content">
+                        <h3>Produits Transformés</h3>
+                        <p>Confitures, conserves et plats préparés maison.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galerie">
+        <div class="container">
+            <h2>Galerie</h2>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="animale">Production Animale</button>
+                <button class="filter-btn" data-filter="vegetale">Production Végétale</button>
+                <button class="filter-btn" data-filter="transformation">Transformation</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="animale">
+                    <img src="./assets/images/2151447279.jpg" alt="Élevage bovin">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="vegetale">
+                    <img src="./assets/images/aubergines-jardin-173602.jpg" alt="Culture maraîchère">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="transformation">
+                    <img src="./assets/images/image-accueil-3.jpg" alt="Transformation fromagère">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="animale">
+                    <img src="./assets/images/2149232250.jpg" alt="Volaille">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="vegetale">
+                    <img src="./assets/images/cashew_intro_4.png" alt="Verger">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="transformation">
+                    <img src="./assets/images/22892.jpg" alt="Conserves">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials fade-in-section" style="display: none;" id="testimonies">
+        <div class="container">
+            <h2>Ce que disent nos clients</h2>
+            <div class="testimonials-slider">
+                <div class="testimonials-container">
+                    <!-- Les témoignages seront chargés dynamiquement -->
+                </div>
+                <div class="testimonial-controls">
+                    <!-- Les dots seront générés dynamiquement -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contactez-Nous</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <!-- <h3>Informations de Contact</h3> -->
+                    <div class="aligner-two-two">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-details">
+                                <h4>Adresse</h4>
+                                <p>Papané, en allant vers Agbassa, commune de Tchaourou</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-details">
+                                <h4>Téléphone</h4>
+                                <p>+229 01 96 29 96 90</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="aligner-two-two">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>contact@agripro.fr</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div class="contact-details">
+                                <h4>Horaires d'ouverture</h4>
+                                <p>Lun - Ven: 8h00 - 18h00<br>Sam: 9h00 - 12h00</p>
+                            </div>
+                        </div>
+                        <!-- <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div> -->
+                    </div>
+                </div>
+                <!-- <div class="contact-form">
+                    <h3>Envoyez-nous un message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-contact">Envoyer le message</button>
+                    </form>
+                </div> -->
+            </div>
+            <!-- <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615509614!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1629983673457!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy"></iframe>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Alafia Agro Business</h3>
+                    <p>Exploitation agricole intégrée spécialisée dans la production animale, végétale et la transformation agro-alimentaire.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <!-- <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#activites">Activités</a></li>
+                        <li><a href="#produits">Produits</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Nos Produits</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Légumes Frais</a></li>
+                        <li><a href="#">Produits Laitiers</a></li>
+                        <li><a href="#">Viandes</a></li>
+                        <li><a href="#">Produits Transformés</a></li>
+                        <li><a href="#">Céréales</a></li>
+                        <li><a href="#">Fruits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i>Papané, en allant vers Agbassa, Commune de Tchaourou.</li>
+                        <li><i class="fas fa-phone"></i> +229 01 96 29 96 90</li>
+                        <li><i class="fas fa-envelope"></i> contact@aab.bj</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 AAB-nourrir-autrement . Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+     <!-- WhatsApp Float Button -->
+     <a href="https://wa.me/33123456789" class="whatsapp-float" target="_blank" aria-label="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
